@@ -33,9 +33,8 @@ GTM Engineering, Strategie und RevOps als ein zusammenhängendes System — weil
 | Zeitraum | Rolle | Unternehmen |
 |---|---|---|
 | 2024 – heute | Senior Sales Operations Analyst | hy Consulting Group |
-| 2023 – heute | Co-Chapter Head Berlin | Pavilion |
+| 2023 – 2024 | Co-Chapter Head Berlin | Pavilion |
 | 2022 – 2024 | Team Lead Revenue Operations | JOIN Solutions AG |
-| 2019 – 2022 | Senior Project Manager | Rocka Sports GmbH |
 
 ### 🛠️ Stack, mit dem ich arbeite
 
@@ -50,7 +49,7 @@ GTM Engineering, Strategie und RevOps als ein zusammenhängendes System — weil
 <div align="center">
 
 **13+ Jahre B2B — von Konzern bis Startup.**
-Der Moment, in dem eine ICP-Entscheidung zu einem Automations-Flow wird, der zu einem Forecast wird, der zu klarer Priorisierung wird — das treibt mich an.
+Der Moment, in dem eine ICP-Entscheidung zu einem Automations-Flow wird, der zu einem Forecast wird, der zu klarer Priorisierung wird das treibt mich an.
 
 📬 [rops.one/#contact](https://rops.one/#contact) · built with too much coffee ☕
 
