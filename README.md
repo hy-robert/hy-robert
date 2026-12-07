@@ -24,7 +24,6 @@ GTM Engineering, Strategie und RevOps als ein zusammenhängendes System — weil
 ### 🧭 Aktuell
 
 - 💼 **Senior Sales Operations Analyst** @ hy — the Axel Springer Consulting Group
-- 🌍 **Co-Chapter Head Berlin** @ Pavilion
 - ✍️ Schreibe regelmäßig auf [Substack](https://ropsone.substack.com/) über ICP, GTM-Stacks & Forecasting
 - 🤝 Offen für 30-min-Calls zu GTM & RevOps-Themen — [Termin buchen](https://rops.one/#contact)
 
